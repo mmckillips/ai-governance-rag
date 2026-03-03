@@ -1,5 +1,8 @@
 beautifulsoup4==4.14.3
+cffi==2.0.0
+cryptography==46.0.5
 lxml==6.0.2
+pycparser==3.0
 pypdf==6.7.4
 python-dateutil==2.9.0.post0
 python-docx==1.2.0
