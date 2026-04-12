@@ -20,7 +20,7 @@ The system ingests governance documents, converts them into vector embeddings, a
 
 The system follows a multi-stage pipeline:
 
-
+```
 
 Documents
 
@@ -48,7 +48,7 @@ Metadata Enrichment
 
 Query Retrieval
 
-
+```
 
 Each stage transforms governance documents into a format that supports semantic retrieval.
 
@@ -140,25 +140,25 @@ Metadata fields include:
 
 
 
-\- authority\_level  
+\- authority\_level
 
 &#x20; (primary, analytical, commentary)
 
 
 
-\- doc\_type  
+\- doc\_type
 
 &#x20; (framework, regulation, implementation guide, analysis)
 
 
 
-\- jurisdiction  
+\- jurisdiction
 
 &#x20; (US, EU, global)
 
 
 
-\- topic\_focus  
+\- topic\_focus
 
 &#x20; (governance, lifecycle, risk, oversight)
 
@@ -198,19 +198,19 @@ Several design choices influence retrieval performance:
 
 
 
-\- Corpus composition  
+\- Corpus composition
 
 &#x20; Framework documents tend to produce stronger retrieval results than legal regulatory texts.
 
 
 
-\- Metadata coverage  
+\- Metadata coverage
 
 &#x20; Jurisdiction and authority metadata significantly improve framework targeting.
 
 
 
-\- Chunk structure  
+\- Chunk structure
 
 &#x20; Chunk boundaries influence the ability to retrieve answer-dense sections from regulatory documents.
 
