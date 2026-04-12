@@ -38,13 +38,12 @@ This project explores whether a RAG pipeline can improve governance analysis by:
 
 - identifying authoritative sources
 
-
 ## Architecture
 
 The system follows a standard RAG architecture with governance-specific enhancements.
 
 ### Retrieval Pipeline:
-
+```
 Documents
 ↓
 Ingestion
@@ -58,7 +57,7 @@ Chroma Vector Index
 Metadata Enrichment
 ↓
 Query Retrieval
-
+```
 Documents are ingested and split into chunks, embedded using OpenAI embeddings, and indexed in a Chroma vector database. Queries are embedded and matched against the vector index. Metadata filters allow retrieval to focus on specific jurisdictions, frameworks, or source types.
 
 ## Key Features
